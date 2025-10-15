@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subhash Lavanuru - TCS Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        
+        header { 
+            background: white; 
+            padding: 60px 20px; 
+            text-align: center; 
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        header h1 { font-size: 3em; color: #667eea; margin-bottom: 10px; }
+        header h2 { font-size: 1.5em; color: #764ba2; margin-bottom: 10px; }
+        header p { font-size: 1.1em; color: #666; max-width: 800px; margin: 0 auto; }
+        
+        .section { 
+            background: white; 
+            padding: 40px; 
+            margin: 30px 0; 
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .section h2 { 
+            font-size: 2.2em; 
+            color: #667eea; 
+            margin-bottom: 20px; 
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+        
+        .tech-stack { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 20px; 
+            margin: 20px 0; 
+        }
+        .tech-card { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .project { 
+            background: #f8f9fa; 
+            padding: 30px; 
+            margin: 25px 0; 
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+        .project h3 { color: #667eea; font-size: 1.8em; margin-bottom: 15px; }
+        .project .meta { 
+            color: #666; 
+            font-style: italic; 
+            margin-bottom: 15px;
+            font-size: 0.95em;
+        }
+        .project .challenge { 
+            background: #fff3cd; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin: 15px 0;
+            border-left: 4px solid #ffc107;
+        }
+        .project .results { 
+            background: #d4edda; 
+            padding: 15px; 
+            border-radius: 8px; 
+            margin: 15px 0;
+            border-left: 4px solid #28a745;
+        }
+        .project ul { margin: 15px 0 15px 25px; }
+        .project li { margin: 8px 0; }
+        
+        .contact { 
+            text-align: center; 
+            padding: 40px; 
+        }
+        .contact a { 
+            color: #667eea; 
+            text-decoration: none; 
+            font-size: 1.2em;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .contact a:hover { color: #764ba2; }
+        
+        footer { 
+            text-align: center; 
+            color: white; 
+            padding: 20px; 
+            margin-top: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Subhash Lavanuru</h1>
+            <h2>Software Developer @ TCS</h2>
+            <p>Windchill PLM Specialist | Enterprise Java Developer | 10 months of experience in document management, workflow automation, and API integration for global manufacturing clients</p>
+        </header>
+
+        <div class="section">
+            <h2>About Me</h2>
+            <p>I'm a Software Developer at TCS with hands-on experience developing enterprise Windchill PLM systems for global manufacturing clients. My work focuses on solving complex problems in document management, workflow automation, and system integration using Java, JSP, and Windchill APIs.</p>
+            <br>
+            <p><strong>Experience Timeline:</strong> February 2025 - Present (10 months)</p>
+            <p><strong>Specialization:</strong> Document Lifecycle Management, Workflow Automation, BOM Processing, API Integration</p>
+        </div>
+
+        <div class="section">
+            <h2>Technical Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-card">Java</div>
+                <div class="tech-card">JSP</div>
+                <div class="tech-card">JavaScript</div>
+                <div class="tech-card">Windchill PLM</div>
+                <div class="tech-card">MVC Architecture</div>
+                <div class="tech-card">RESTful APIs</div>
+                <div class="tech-card">SQL</div>
+                <div class="tech-card">Eclipse IDE</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Major Projects</h2>
+            
+            <div class="project">
+                <h3>1. Document Management & Format Conversion System</h3>
+                <div class="meta">Duration: March 2025 | Role: Java Developer</div>
+                
+                <div class="challenge">
+                    <strong>The Challenge:</strong> Manufacturing clients experienced data corruption when importing Excel documents into Windchill PLM. nbsp (non-breaking space) character encoding issues were causing document relationship failures, leading to 200% increase in client complaints.
+                </div>
+                
+                <p><strong>Technologies:</strong> Java, Windchill API, Apache POI, JSP, MVC Architecture</p>
+                
+                <p><strong>Solution Approach:</strong></p>
+                <ul>
+                    <li>Built format validation layer to detect problematic characters before import</li>
+                    <li>Implemented character encoding normalization utilities</li>
+                    <li>Developed document relationship mapping system</li>
+                    <li>Integrated with existing Windchill import workflow</li>
+                    <li>Added comprehensive error logging and monitoring</li>
+                </ul>
+                
+                <div class="results">
+                    <strong>Results & Impact:</strong><br>
+                    ✓ 80% reduction in document import failures<br>
+                    ✓ 95% improvement in character encoding success rate<br>
+                    ✓ 60% decrease in client support tickets<br>
+                    ✓ 100% success rate for document relationship creation
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>2. Workflow Automation - ECR/ECN Processing</h3>
+                <div class="meta">Duration: April - June 2025 | Role: Workflow Developer</div>
+                
+                <div class="challenge">
+                    <strong>The Challenge:</strong> Manual processing of Engineering Change Requests (ECR) and Engineering Change Notices (ECN) was causing 3-5 day delays. Engineers spent 4-6 hours manually identifying affected parts in complex Bill of Materials structures, missing 15-20% of downstream impacts.
+                </div>
+                
+                <p><strong>Technologies:</strong> Java, Windchill Workflow Engine, BOM APIs, Change Management APIs</p>
+                
+                <p><strong>Solution Approach:</strong></p>
+                <ul>
+                    <li>Developed automated BOM traversal engine for complex product hierarchies</li>
+                    <li>Implemented workflow robot for ECR/ECN processing</li>
+                    <li>Built conditional routing logic based on change impact analysis</li>
+                    <li>Created automated reviewer assignment system</li>
+                    <li>Implemented real-time stakeholder notification system</li>
+                </ul>
+                
+                <div class="results">
+                    <strong>Results & Impact:</strong><br>
+                    ✓ 65% reduction in processing time (5.2 days → 1.8 days)<br>
+                    ✓ 90% reduction in manual effort (4-6 hours → 30 minutes)<br>
+                    ✓ 18% improvement in affected object accuracy<br>
+                    ✓ $50,000/month cost savings in engineering time
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>3. Object Initialization Rules (OIR) System</h3>
+                <div class="meta">Duration: July - September 2025 | Role: PLM Developer</div>
+                
+                <div class="challenge">
+                    <strong>The Challenge:</strong> Manual part categorization and folder assignment was causing inconsistent data organization. Engineers spent 5-10 minutes per part on setup, with 25-30% classification error rate and frequent revision number conflicts.
+                </div>
+                
+                <p><strong>Technologies:</strong> Java, Windchill OIR Framework, Lifecycle Management APIs</p>
+                
+                <p><strong>Solution Approach:</strong></p>
+                <ul>
+                    <li>Developed automated folder location assignment based on part attributes</li>
+                    <li>Implemented revision series management system</li>
+                    <li>Built lifecycle state automation logic</li>
+                    <li>Created configurable classification rule engine</li>
+                    <li>Integrated with existing Windchill part creation workflow</li>
+                </ul>
+                
+                <div class="results">
+                    <strong>Results & Impact:</strong><br>
+                    ✓ 95% reduction in part setup time (5-10 min → 30 sec)<br>
+                    ✓ 28% improvement in classification accuracy (70% → 98%)<br>
+                    ✓ 92% reduction in folder location errors<br>
+                    ✓ Consistent part organization across all product families
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>4. Advanced Query Optimization</h3>
+                <div class="meta">Duration: August - October 2025 | Role: Performance Engineer</div>
+                
+                <div class="challenge">
+                    <strong>The Challenge:</strong> Performance issues with large dataset queries were causing timeouts and slow response times when processing manufacturing BOMs with 1000+ parts. QueryResult iterations were inefficient, causing memory issues and user frustration.
+                </div>
+                
+                <p><strong>Technologies:</strong> Java, Windchill QueryResult APIs, SQL Optimization, Caching</p>
+                
+                <p><strong>Solution Approach:</strong></p>
+                <ul>
+                    <li>Analyzed and optimized QueryResult iteration patterns</li>
+                    <li>Implemented caching layer for frequently accessed data</li>
+                    <li>Developed batch processing for large datasets</li>
+                    <li>Optimized SQL queries and database indexing</li>
+                    <li>Implemented lazy loading strategies</li>
+                </ul>
+                
+                <div class="results">
+                    <strong>Results & Impact:</strong><br>
+                    ✓ 70% improvement in query performance<br>
+                    ✓ 85% reduction in memory usage<br>
+                    ✓ Elimination of timeout errors<br>
+                    ✓ Scalable solution for enterprise-scale datasets
+                </div>
+            </div>
+        </div>
+
+        <div class="section contact">
+            <h2>Let's Connect</h2>
+            <p style="margin: 20px 0;">I'm always interested in discussing enterprise software development, PLM systems, and new opportunities.</p>
+            <a href="mailto:subhashvenkata1430@gmail.com">📧 Email</a>
+            <a href="https://github.com/Subhash0910">💻 GitHub</a>
+            <a href="https://www.linkedin.com/in/lavanuru-subhash-647b32344?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">💼 LinkedIn</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Subhash Lavanuru. All rights reserved.</p>
+            <p>Professional Experience Portfolio - TCS Windchill PLM Development</p>
+        </footer>
+    </div>
+</body>
+</html>
